@@ -10,11 +10,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update the examples to STAC 1.1.0.
+
 ### Deprecated
 
 ### Removed
 
 ### Fixed
+
+- Validate `hreflang` on links and assets.
 
 ## [1.0.0] - 2023-03-06
 

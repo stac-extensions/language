@@ -2,12 +2,14 @@
   "name": "stac-extensions",
   "version": "1.0.0",
   "scripts": {
-    "test": "npm run check-markdown && npm run check-examples",
+    "test": "npm run check-markdown && npm run check-examples && npm run check-schema",
     "check-markdown": "remark . -f -r .github/remark.yaml",
     "check-examples": "stac-node-validator . --lint --verbose --schemaMap https://stac-extensions.github.io/language/v1.0.0/schema.json=./json-schema/schema.json",
+    "check-schema": "node tests/schema.js",
     "format-examples": "stac-node-validator . --format --schemaMap https://stac-extensions.github.io/language/v1.0.0/schema.json=./json-schema/schema.json"
   },
   "dependencies": {
+    "ajv": "^8.20.0",
     "remark-cli": "^8.0.0",
     "remark-lint": "^7.0.0",
     "remark-lint-no-html": "^2.0.0",
